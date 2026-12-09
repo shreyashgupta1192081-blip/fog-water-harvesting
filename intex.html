@@ -1,1 +1,209 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Fog Water Harvesting</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+ background:#050914;
+ color:#eaf5ff;
+ font-family:Arial,sans-serif;
+ overflow-x:hidden;
+}
+header{
+ display:flex;justify-content:space-between;align-items:center;
+ padding:20px 6%;
+ background:#080f20;
+ border-bottom:1px solid #123c70;
+ position:sticky;top:0;z-index:10;
+}
+.logo{font-size:23px;font-weight:bold;color:#29a9ff}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:#c4d9f5;text-decoration:none;font-size:14px}
+nav a:hover{color:#29a9ff}
+.lang{
+ background:#087bca;color:white;border:0;
+ padding:10px 15px;border-radius:8px;cursor:pointer
+}
+.hero{
+ min-height:85vh;padding:90px 8%;
+ display:flex;align-items:center;justify-content:space-between;
+ gap:35px;flex-wrap:wrap;
+ background:radial-gradient(circle at 75% 40%,#103d70 0%,#050914 55%);
+}
+.hero-content{max-width:650px}
+.tag{color:#29a9ff;letter-spacing:3px;font-size:12px}
+h1{font-size:clamp(38px,6vw,65px);margin:22px 0;line-height:1.1}
+h1 span{color:#29a9ff}
+.hero p{color:#9bb5d3;line-height:1.8;font-size:16px}
+.btn{
+ display:inline-block;margin-top:28px;padding:14px 23px;
+ background:#087bca;color:white;text-decoration:none;
+ border-radius:9px;font-weight:bold;
+ box-shadow:0 0 22px #087bca55;
+}
+.btn:hover{background:#29a9ff}
+.visual{
+ width:310px;height:310px;border-radius:50%;
+ border:2px solid #168ee8;display:grid;place-items:center;
+ font-size:110px;
+ box-shadow:0 0 35px #087bca66,inset 0 0 35px #087bca33;
+ animation:glow 3s infinite alternate;
+}
+@keyframes glow{to{box-shadow:0 0 70px #168ee8,inset 0 0 60px #168ee855}}
+.section{padding:70px 7%}
+.heading{text-align:center;margin-bottom:40px}
+.heading h2{font-size:34px;color:#eaf5ff}
+.heading p{color:#91aaca;margin-top:12px}
+.cards{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:22px
+}
+.card{
+ background:linear-gradient(145deg,#101d34,#080e1c);
+ border:1px solid #173e68;border-radius:17px;
+ padding:25px;transition:.3s;
+}
+.card:hover{transform:translateY(-7px);border-color:#29a9ff;box-shadow:0 0 25px #087bca33}
+.card .icon{font-size:35px}
+.card h3{color:#29a9ff;margin:16px 0 10px}
+.card p{color:#9bb5d3;line-height:1.6;font-size:14px}
+.card a{display:inline-block;color:#42b4ff;margin-top:18px;text-decoration:none}
+.stats{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+ gap:18px;margin-top:40px
+}
+.stat{
+ background:#0c1b30;padding:24px;border:1px solid #164d7c;
+ border-radius:14px;text-align:center
+}
+.stat h2{color:#29a9ff;font-size:30px}
+.stat p{color:#9bb5d3;margin-top:8px}
+.about{
+ background:#0a1528;border:1px solid #17436d;
+ border-radius:20px;padding:35px;line-height:1.8
+}
+footer{
+ text-align:center;padding:28px;color:#7896b8;
+ background:#080f20;border-top:1px solid #173e68;
+}
+@media(max-width:700px){
+ header{flex-wrap:wrap;gap:15px}
+ nav{width:100%;gap:14px}
+ .hero{padding:65px 6%;justify-content:center}
+ .visual{width:220px;height:220px;font-size:75px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">☁ FOG<span style="color:white">HARVEST</span></div>
+ <nav>
+  <a href="index.html">Home</a>
+  <a href="pages/dashboard.html">Dashboard</a>
+  <a href="pages/process.html">Process</a>
+  <a href="pages/farm-zones.html">Farm Zones</a>
+  <a href="pages/devices.html">Devices</a>
+  <a href="pages/sensors.html">Sensors</a>
+  <a href="pages/analytics.html">Analytics</a>
+ </nav>
+ <button class="lang" onclick="toggleLanguage()">हिन्दी / EN</button>
+</header>
+
+<section class="hero">
+ <div class="hero-content">
+  <div class="tag" data-en="SCIENCE FOR RURAL TRANSFORMATION"
+       data-hi="ग्रामीण परिवर्तन के लिए विज्ञान">
+   SCIENCE FOR RURAL TRANSFORMATION
+  </div>
+
+  <h1 data-en="Smart Fog Water <span>Harvesting</span>"
+      data-hi="स्मार्ट फॉग वाटर <span>हार्वेस्टिंग</span>">
+   Smart Fog Water <span>Harvesting</span>
+  </h1>
+
+  <p data-en="An innovative concept that captures water droplets from fog, filters and stores collected water, and helps deliver it to agricultural fields through smart water management."
+     data-hi="एक नवीन तकनीक जो कोहरे से पानी की बूंदें इकट्ठा करती है, उन्हें फिल्टर करके स्टोर करती है और स्मार्ट जल प्रबंधन द्वारा खेतों तक पहुँचाने में मदद करती है।">
+   An innovative concept that captures water droplets from fog, filters and stores collected water, and helps deliver it to agricultural fields through smart water management.
+  </p>
+
+  <a href="pages/dashboard.html" class="btn"
+     data-en="Explore Dashboard →"
+     data-hi="डैशबोर्ड देखें →">Explore Dashboard →</a>
+ </div>
+
+ <div class="visual">🌫️💧</div>
+</section>
+
+<section class="section">
+ <div class="heading">
+  <h2>PROJECT MODULES</h2>
+  <p>Explore the complete Smart Fog Water Harvesting system.</p>
+ </div>
+
+ <div class="cards">
+  <div class="card"><div class="icon">📊</div><h3>Dashboard</h3><p>Monitor the overall project status and sample water readings.</p><a href="pages/dashboard.html">Explore →</a></div>
+
+  <div class="card"><div class="icon">🌫️</div><h3>Fog Collection</h3><p>Understand how fog droplets are captured by the mesh.</p><a href="pages/process.html">Explore →</a></div>
+
+  <div class="card"><div class="icon">🌱</div><h3>Farm Zones</h3><p>Explore sample water allocation for different crop areas.</p><a href="pages/farm-zones.html">Explore →</a></div>
+
+  <div class="card"><div class="icon">⚙️</div><h3>Devices</h3><p>Learn about mesh, pipes, filters, tanks and other components.</p><a href="pages/devices.html">Explore →</a></div>
+
+  <div class="card"><div class="icon">📡</div><h3>Smart Sensors</h3><p>Understand humidity, temperature and tank-level monitoring.</p><a href="pages/sensors.html">Explore →</a></div>
+
+  <div class="card"><div class="icon">📈</div><h3>Analytics</h3><p>Explore sample water collection trends and insights.</p><a href="pages/analytics.html">Explore →</a></div>
+
+  <div class="card"><div class="icon">🗂️</div><h3>Data Records</h3><p>View and export sample monitoring records.</p><a href="pages/database.html">Explore →</a></div>
+
+  <div class="card"><div class="icon">💡</div><h3>About Project</h3><p>Discover objectives, benefits, limitations and future scope.</p><a href="pages/about.html">Explore →</a></div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="heading"><h2>PROJECT HIGHLIGHTS</h2></div>
+ <div class="stats">
+  <div class="stat"><h2>01</h2><p>Fog Collection</p></div>
+  <div class="stat"><h2>02</h2><p>Water Filtration</p></div>
+  <div class="stat"><h2>03</h2><p>Smart Storage</p></div>
+  <div class="stat"><h2>04</h2><p>Farm Irrigation</p></div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="about">
+  <h2 style="color:#29a9ff">Our Vision</h2>
+  <p>To demonstrate how fog harvesting can become a supplementary water source in suitable rural regions. This concept combines natural water collection, filtration, storage and smart irrigation to encourage sustainable agriculture and water conservation.</p>
+  <br>
+  <p><b>Important:</b> This website is an educational demonstration. Live sensor readings and machine controls require real hardware and a connected backend.</p>
+ </div>
+</section>
+
+<footer>
+ ☁ FOGHARVEST | Smart Fog Water Harvesting<br><br>
+ Science for Rural Transformation · Educational Project
+</footer>
+
+<script>
+let currentLanguage="en";
+function toggleLanguage(){
+ currentLanguage=currentLanguage==="en"?"hi":"en";
+ document.querySelectorAll("[data-en]").forEach(el=>{
+  el.innerHTML=el.getAttribute("data-"+currentLanguage);
+ });
+ document.querySelector(".lang").textContent=
+ currentLanguage==="en"?"हिन्दी / EN":"English / हिन्दी";
+}
+</script>
+
+</body>
+</html>
+
